@@ -79,5 +79,7 @@ The administrator manages all user accounts, including creating, deactivating, o
 ## Relationships
 
 **Generalization**: Student, Career Advisor, and Admin are all specialized types of a general User. Every User can Log In, so I will use the same login format once instead of three times.
+
 **Include**: "Review Student Progress" includes "View Progress Summary." The advisor's review always reuses the same summary the student sees.
+
 **Extend**: "Set Deadline Reminder" extends "Add Application." Setting a reminder is optional and only happens sometimes while adding an application.
