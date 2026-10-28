@@ -103,5 +103,5 @@ Current Sprint Feature: View Applications
 This storyboard shows how a student can use Internship Tracker to view their saved internship applications. Before using our application, students may have trouble remembering where they applied and have to search through old emails. With Internship Tracker, students can view all their applications in one place, check their statuses and deadlines, and select an application to see more details. This helps students stay organized throughout their internship search.
 
 **Storyboard**
-<img width="1536" height="1024" alt="consolidated" src="https://github.com/user-attachments/assets/a749a6b2-745d-49cd-8020-c9b3698e7288" />
+<img width="1500" height="900" alt="consolidated" src="https://github.com/user-attachments/assets/a749a6b2-745d-49cd-8020-c9b3698e7288" />
 
