@@ -3,6 +3,8 @@ Welcome to our wiki!
 
 ## Overview
 
+Our Internship Tracker is a web application that helps students keep track of all their internship applications in one place. Students can add applications, update their statuses, take notes, and see how their internship search is going. We also plan to include features like deadline reminders, application statistics, and an AI assistant to make the internship search process easier.
+
 This use case diagram shows how different users will use our Internship Tracker system. We will have 4 main actors: 
 - Students: students can manage their internship applications, update application statuses, add notes, and view their progress. 
 - Career advisors: they can review student progress
