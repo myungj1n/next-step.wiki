@@ -9,6 +9,18 @@ This use case diagram shows how different users will use our Internship Tracker 
 - Admin: Admins can manage all the user accounts. 
 - Notification service: supports deadline reminders.
 
+## Feature List
+
+Our Internship Tracker (Next Step) will include the following features:
+
+- Application View and Management (#1 Priority): Students can add, view, edit, and delete internship applications, update their statuses, and add notes.
+
+- Calendar and Reminders (#2 Priority): Students can track important dates and receive deadline reminders.
+
+- Application Statistics (#3 Priority): Students can view their application statistics and track their progress.
+
+- AI Assistant (#4 Priority): Students can get help with internship applications and interview preparation through an AI chatbot.
+
 ## Use Case Diagram
 <img width="749" height="706" alt="wiki" src="https://github.com/user-attachments/assets/24b3fc82-c878-43f7-96db-943bd38b7809" />
 
