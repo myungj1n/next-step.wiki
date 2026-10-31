@@ -1,3 +1,0 @@
-- [[Home]]
-- [[Our wiki!]]
-- [[Challenges]]
