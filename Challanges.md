@@ -1,4 +1,3 @@
-## Challenges
 This page will document the challenges our team faced during each sprint and how we handled them.
 
 ### Sprint 1:
