@@ -21,7 +21,7 @@ Our Internship Tracker (Next Step) will include the following features:
 
 ## Use Case Diagram
 
-![Revised Use Case Diagram Sprint 1](Revised%20Use%20Case%20Diagram%20Sprint%201.png)
+![Revised Use Case Diagram Sprint 1](Revised Use Case Diagram Sprint 1.png)
 
 ---
 
