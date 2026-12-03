@@ -56,3 +56,35 @@ For our final sprint, we expanded our product by implementing three additional f
 ## Change Log (Ferris Abouelfadl)
 
 No changes were made to the requirements, architecture, or design during this sprint. The team reviewed these during sprint planning and development and determined that the original plans still met the project's needs. Since no changes were necessary, the team continued with the existing design and implementation plan.
+
+---
+
+## Takeaways from UX Design
+
+### 1. Progress Tab
+
+One of the things we did to improve our UX was adding a Progress tab. We realized that if a student applies to a lot of internships, it can be pretty difficult for them to keep track of how they are doing just by looking at a list of applications. Because of that, we decided to create a separate page where users can see their overall statistics. This saves users time and gives them another way to view their application data.
+
+### 2. Application Forms
+
+Another thing we did was improve our Add and Edit Application forms. We wanted to make sure users could easily enter their application information without getting confused. We also tried to keep the layout of both forms similar so that users would already be familiar with the interface when they wanted to update an application. This helped us maintain consistency throughout our website.
+
+### 3. Navigation Sidebar
+
+We wanted to make our website easy to navigate, especially as we started adding more features throughout the semester. We decided to use a navigation sidebar so users could easily switch between their applications, reminders, statistics, and AI Advisor. This makes it easier for users to find what they are looking for without having to go through multiple pages.
+
+## Challenges During the Design Process
+
+### 1. Organizing the Progress Tab
+
+While doing the Progress tab, we also ran into some design problems. So we gotta figure out how to organize all the statistics. There are a lot of numbers here. And we realized that if we put too much information in one section, it could be overwhelming for users, especially when they have a lot of applications. So before we started implementing this feature, we decided to separate the information into different cards. For example, we have one card for resume performance, another for application status, and another for waiting time. This way, users can focus on the information they actually want to see instead of having to look through everything. It also makes the overall page look cleaner and easier to actually navigate.
+
+### 2. Communication Between System Components
+
+Another challenge we had during the design phase was figuring out how different parts of our system would communicate with each other. We wanted to keep our UI, business logic, and database logic separate so that our code would be easier to maintain. We used sequence diagrams to help us visualize how everything would work together before we started writing the code. This also made the implementation process easier because we already had an idea of what each component was responsible for.
+
+## What Is Next for Our Product?
+
+If we had more time to work on our project, one of the things we would like to implement is email integration. This would allow users to automatically track their internship applications instead of having to enter everything manually. We would also like to improve our AI Advisor so that it could help students review their resumes and prepare for interviews. Another thing we could improve is our Statistics feature by tracking when applications move between different stages of the hiring process.
+
+Overall, we want our website to be more than just an internship tracker. We want it to be something that students can use throughout their entire internship search process.
